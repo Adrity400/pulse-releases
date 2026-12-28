@@ -1,6 +1,6 @@
 {
-  "version": "0.1.8",
+  "version": "0.1.9",
   "publishedAt": "2026-12-28",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.8/Pulse_0.1.8_x64-setup.exe",
-  "notes": "- Eliminado 'Epic Online Services' y otros componentes auxiliares del escáner de Epic Games.\n- Añadida la carátula oficial de Roblox (y otros juegos) cuando se detecta desde Xbox PC.\n- Nuevo tema gratuito 'Pure Black' (negro OLED puro #000000).\n- La pestaña de Actualizaciones de testing y las builds locales ahora solo son visibles para Admins/Owners."
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.9/Pulse_0.1.9_x64-setup.exe",
+  "notes": "- Mucha mejor visibilidad de la foto de fondo personalizada entre todos los juegos (eliminado el doble oscurecimiento).\n- Nuevo ajuste 'Brillo de la foto' (30%–120%) junto a 'Oscuridad / Velo' (0%–90%) y 'Desenfoque' (0–24 px).\n- Valores por defecto mucho más claros al elegir una foto (velo 28%, desenfoque 2 px, brillo 90%)."
 }
