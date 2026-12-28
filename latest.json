@@ -1,6 +1,6 @@
 {
-  "version": "0.1.7",
+  "version": "0.1.8",
   "publishedAt": "2026-12-28",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.7/Pulse_0.1.7_x64-setup.exe",
-  "notes": "- Eliminado el interruptor Modo Pro [DEV]: ahora Pulse Pro requiere cuenta real autorizada desde Supabase.\n- Apartado visible de Claves de licencia (PULSE-XXXX-XXXX) en Ajustes → Cuenta.\n- Registro abierto para todo el mundo tanto en la app como en el portal web.\n- ProModal actualizado con acceso directo a iniciar sesión o canjear clave."
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.8/Pulse_0.1.8_x64-setup.exe",
+  "notes": "- Eliminado 'Epic Online Services' y otros componentes auxiliares del escáner de Epic Games.\n- Añadida la carátula oficial de Roblox (y otros juegos) cuando se detecta desde Xbox PC.\n- Nuevo tema gratuito 'Pure Black' (negro OLED puro #000000).\n- La pestaña de Actualizaciones de testing y las builds locales ahora solo son visibles para Admins/Owners."
 }
