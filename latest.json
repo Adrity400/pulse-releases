@@ -1,6 +1,7 @@
 {
-  "version": "0.1.10",
+  "version": "0.1.11",
   "publishedAt": "2026-12-28",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.10/Pulse_0.1.10_x64-setup.exe",
-  "notes": "- Actualizaciones automáticas mucho más fiables para todos los usuarios (fetch directo CORS, curl.exe nativo y respaldo GitHub Releases API).\n- Comprobación inmediata al abrir Pulse (sin esperar al escaneo) y cada 3 minutos.\n- Descarga e instalación silenciosa más rápida con curl.exe en Windows 10/11.\n- La pestaña de testing/builds locales sigue oculta para usuarios normales (solo Admins/Owners)."
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.11/Pulse_0.1.11_x64-setup.exe",
+  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.11/pulse-launcher.exe",
+  "notes": "- Actualizaciones 100% silenciosas y autónomas (cero ventanas de 'Desinstalación de Pulse' ni asistentes NSIS).\n- Reemplazo directo y atómico del ejecutable con copia de seguridad de rollback y reinicio automático.\n- Fallback seguro con '/S /UPDATE' si la instalación está en una carpeta protegida."
 }
