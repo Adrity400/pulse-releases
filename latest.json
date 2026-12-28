@@ -1,8 +1,8 @@
 {
-  "version": "0.1.19",
+  "version": "0.1.20",
   "publishedAt": "2026-12-28",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.19/Pulse_0.1.19_x64-setup.exe",
-  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.19/pulse-launcher.exe",
-  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.19/pulse-update.pup",
-  "notes": "- Nuevo sistema de actualización propio (.pup): archivo exclusivo de Pulse con verificación SHA-256 que se descarga en %TEMP%, se aplica solo sin abrir nada y se elimina automáticamente.\n- Feed principal cambiado a GitHub Releases directo (sin retraso de caché de 5 min)."
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.20/Pulse_0.1.20_x64-setup.exe",
+  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.20/pulse-launcher.exe",
+  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.20/pulse-update.pup",
+  "notes": "- Ahora puedes ocultar/mostrar los controles de Steam (estado, amigos, descargas y cambiador de cuentas) y los de Epic Games con la flecha junto al contador."
 }
