@@ -1,8 +1,8 @@
 {
-  "version": "0.1.22",
+  "version": "0.1.23",
   "publishedAt": "2026-12-28",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.22/Pulse_0.1.22_x64-setup.exe",
-  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.22/pulse-launcher.exe",
-  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.22/pulse-update.pup",
-  "notes": "- Bandeja del sistema de Windows ('la flechita'): al cerrar con la X, Pulse se queda en segundo plano contando tu tiempo de juego y vigilando tus bibliotecas con consumo mínimo. Clic izquierdo para abrirlo y clic derecho para salir completamente.\n- Nuevo interruptor en Ajustes → Rendimiento para activar/desactivar el cierre a la bandeja."
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.23/Pulse_0.1.23_x64-setup.exe",
+  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.23/pulse-launcher.exe",
+  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.23/pulse-update.pup",
+  "notes": "- Detección ampliada de juegos recién comprados o sin tiempo jugado en Steam (escanea localconfig.vdf completo y librarycache ordenado por los más recientes, verificando tipo 'game').\n- Sincronización silenciosa automática cada 1 minuto de TODAS tus bibliotecas y cuentas de Steam (también cuando Pulse está en la bandeja)."
 }
