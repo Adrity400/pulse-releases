@@ -1,7 +1,8 @@
 {
-  "version": "0.1.18",
+  "version": "0.1.19",
   "publishedAt": "2026-12-28",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.18/Pulse_0.1.18_x64-setup.exe",
-  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.18/pulse-launcher.exe",
-  "notes": "- Barra superior totalmente adaptable (ya no se cortan 'Escanear' ni '+ Añadir' al reducir la ventana).\n- Actualizador 100% autónomo: descarga y aplica nuevas versiones en silencio reiniciando Pulse sin pulsar nada ni abrir el asistente.\n- Conserva el temporizador del juego activo (ej. Roblox) aunque Pulse se actualice mientras juegas.\n- Sincronización automática de TODAS las cuentas de Steam al abrir la app + filtro por cuenta + etiqueta de propietario en cada carátula.\n- Corregidos caracteres raros en títulos (Call of Duty®, Overwatch®, SCP – Containment Breach)."
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.19/Pulse_0.1.19_x64-setup.exe",
+  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.19/pulse-launcher.exe",
+  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.19/pulse-update.pup",
+  "notes": "- Nuevo sistema de actualización propio (.pup): archivo exclusivo de Pulse con verificación SHA-256 que se descarga en %TEMP%, se aplica solo sin abrir nada y se elimina automáticamente.\n- Feed principal cambiado a GitHub Releases directo (sin retraso de caché de 5 min)."
 }
