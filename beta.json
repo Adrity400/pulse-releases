@@ -1,9 +1,9 @@
 {
-  "version": "0.1.25",
+  "version": "0.1.26",
   "channel": "beta",
   "publishedAt": "2026-12-28",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.25-beta/Pulse_0.1.25_x64-setup.exe",
-  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.25-beta/pulse-launcher.exe",
-  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.25-beta/pulse-update.pup",
-  "notes": "[BETA] - Eliminado el escaneo de appcache/librarycache que metía apps que no son tuyas (SteamVR, Source Filmmaker, Steam 360 Video Player, Valve Index, RE6 Benchmark Tool).\n[BETA] - Ahora solo lista juegos reales de tus cuentas en localconfig.vdf, XML público o Steam Web API."
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.26-beta/Pulse_0.1.26_x64-setup.exe",
+  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.26-beta/pulse-launcher.exe",
+  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.26-beta/pulse-update.pup",
+  "notes": "[BETA] - Biblioteca exacta de Steam leyendo localconfig.vdf + userdata/librarycache/*.json + cloud-storage-namespace-1.json (respeta 'Ocultos', incluye demos y juegos con 0 min como A Way Out, Battlefield 6, House Flipper y Marvel Rivals; cero basura).\n[BETA] - Arreglado el cambio de cuenta Steam: cierra Steam primero y actualiza loginusers.vdf (AutoLogin + MostRecent + timestamp) además del registro antes de arrancar en -silent."
 }
