@@ -1,7 +1,7 @@
 {
-  "version": "0.1.12",
+  "version": "0.1.13",
   "publishedAt": "2026-12-28",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.12/Pulse_0.1.12_x64-setup.exe",
-  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.12/pulse-launcher.exe",
-  "notes": "- Nuevo apartado dedicado 'No instalados' en la barra lateral izquierda (bajo Biblioteca).\n- Detección automática de tus juegos de Steam no instalados incluso con perfil privado y sin API key (lee localconfig.vdf y resuelve nombres/carátulas con caché local).\n- Botón 'Instalar' en 1 clic desde la cuadrícula, la lista compacta y el panel del juego (steam://install).\n- Nota honesta en UI: Epic Games no guarda su catálogo no instalado en Windows sin OAuth."
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.13/Pulse_0.1.13_x64-setup.exe",
+  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.13/pulse-launcher.exe",
+  "notes": "- La versión bajo Ajustes (y en el resto de la app) ahora muestra siempre la versión real compilada automáticamente."
 }
