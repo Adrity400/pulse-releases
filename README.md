@@ -1,4 +1,4 @@
-﻿# Pulse Releases (`usepulse.es`)
+﻿# Pulse Releases
 
 Public release feed and official Windows installers for **Pulse**. Source code is kept private.
 
@@ -8,7 +8,7 @@ Public release feed and official Windows installers for **Pulse**. Source code i
 
 ## Derechos de autor / Copyright
 
-© 2026 **Pulse (`usepulse.es`) — Adrity400**. **Todos los derechos reservados / All rights reserved.**
+© 2026 **Pulse — Adrity400**. **Todos los derechos reservados / All rights reserved.**
 
 El uso, copia, modificación, redistribución o ingeniería inversa de los instaladores, binarios, paquetes `.pup`, marca y logotipos de Pulse sin autorización expresa por escrito está estrictamente prohibido. Consulta el archivo [LICENSE](LICENSE) para más detalles.
 

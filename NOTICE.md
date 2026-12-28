@@ -1,6 +1,6 @@
 # Third-Party Trademarks Notice
 
-Copyright (c) 2026 Pulse (`usepulse.es`) — Adrity400. All rights reserved.
+Copyright (c) 2026 Pulse — Adrity400. All rights reserved.
 
 Pulse is an independent desktop game launcher and is not affiliated with,
 endorsed by, or sponsored by any of the platforms or publishers listed below.
