@@ -1,9 +1,9 @@
 {
-  "version": "0.1.24",
+  "version": "0.1.25",
   "channel": "beta",
   "publishedAt": "2026-12-28",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.24-beta/Pulse_0.1.24_x64-setup.exe",
-  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.24-beta/pulse-launcher.exe",
-  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.24-beta/pulse-update.pup",
-  "notes": "[BETA] - Traducciones completas a los 11 idiomas en ProModal, Sidebar, TopBar, Actualizaciones, bandeja y cambiador de cuentas de Steam.\n[BETA] - Ya no escanea bibliotecas mientras Pulse está en la bandeja del sistema, y reescanea al instante en cuanto vuelves a abrirlo."
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.25-beta/Pulse_0.1.25_x64-setup.exe",
+  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.25-beta/pulse-launcher.exe",
+  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.25-beta/pulse-update.pup",
+  "notes": "[BETA] - Eliminado el escaneo de appcache/librarycache que metía apps que no son tuyas (SteamVR, Source Filmmaker, Steam 360 Video Player, Valve Index, RE6 Benchmark Tool).\n[BETA] - Ahora solo lista juegos reales de tus cuentas en localconfig.vdf, XML público o Steam Web API."
 }
