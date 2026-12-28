@@ -1,6 +1,6 @@
 {
-  "version": "0.1.6",
+  "version": "0.1.7",
   "publishedAt": "2026-12-28",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.6/Pulse_0.1.6_x64-setup.exe",
-  "notes": "- Cuentas reales conectadas con Supabase en Ajustes → Cuenta (iniciar sesión, registrarse y sincronización automática de Pulse Pro).\n- Canje de claves de licencia PULSE-XXXX-XXXX directamente dentro de la app.\n- Portal web conectado por defecto al proyecto Supabase para dar/quitar Pro desde el panel Admin."
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.7/Pulse_0.1.7_x64-setup.exe",
+  "notes": "- Eliminado el interruptor Modo Pro [DEV]: ahora Pulse Pro requiere cuenta real autorizada desde Supabase.\n- Apartado visible de Claves de licencia (PULSE-XXXX-XXXX) en Ajustes → Cuenta.\n- Registro abierto para todo el mundo tanto en la app como en el portal web.\n- ProModal actualizado con acceso directo a iniciar sesión o canjear clave."
 }
