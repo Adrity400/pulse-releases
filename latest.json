@@ -1,6 +1,6 @@
 {
-  "version": "0.1.5",
+  "version": "0.1.6",
   "publishedAt": "2026-12-28",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.5/Pulse_0.1.5_x64-setup.exe",
-  "notes": "- Corregido el bug que hacía detectar falsas actualizaciones en la misma versión y reiniciar en bucle.\n- Seguimiento automático del tiempo jugado aunque NO abras el juego desde Pulse (Steam, Epic, Riot, Roblox, accesos directos).\n- Selector rápido de estado de Steam (Conectado, Ausente, No molestar, Invisible, Desconectado) + acceso a Amigos y Descargas.\n- Gestión directa de Steam en el panel del juego: Verificar archivos, Tienda, Desinstalar e Instalar.\n- Biblioteca de juegos no instalados de Steam (filtro Instalados / No instalados) con botón Instalar en 1 clic."
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.6/Pulse_0.1.6_x64-setup.exe",
+  "notes": "- Cuentas reales conectadas con Supabase en Ajustes → Cuenta (iniciar sesión, registrarse y sincronización automática de Pulse Pro).\n- Canje de claves de licencia PULSE-XXXX-XXXX directamente dentro de la app.\n- Portal web conectado por defecto al proyecto Supabase para dar/quitar Pro desde el panel Admin."
 }
