@@ -1,7 +1,7 @@
 {
-  "version": "0.1.16",
+  "version": "0.1.17",
   "publishedAt": "2026-12-28",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.16/Pulse_0.1.16_x64-setup.exe",
-  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.16/pulse-launcher.exe",
-  "notes": "- Global fix multi-cuenta de Steam: ahora escanea TODAS tus cuentas locales sin duplicar juegos; si un juego está en varias cuentas te deja elegir con cuál abrirlo (y cifra la lista con Windows DPAPI).\n- Cambio de cuenta y lanzamiento de Steam silenciosos usando los flags oficiales (-silent y -silent -applaunch).\n- Añadido estado y botón 'Buscar ahora' de actualizaciones vía GitHub en Ajustes → Datos."
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.17/Pulse_0.1.17_x64-setup.exe",
+  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.17/pulse-launcher.exe",
+  "notes": "- Corregido Ajustes → Actualizaciones: ahora siempre usa sustitución autónoma y silenciosa del ejecutable (pulse-launcher.exe) sin abrir el asistente de instalación NSIS.\n- Instalación silenciosa activada por defecto."
 }
