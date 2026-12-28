@@ -1,6 +1,6 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "publishedAt": "2026-12-28",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.2/Pulse_0.1.2_x64-setup.exe",
-  "notes": "- Nuevo para Pro: Modo transparente (cristal) nativo en Windows con slider de opacidad.\n- Nuevo para Pro: Elige cualquier foto de tus archivos (PNG, JPG, WebP, GIF) para ponerla de fondo.\n- Panel de desenfoque ajustable (0-24 px) con efecto cristal esmerilado en barra lateral y superior.\n- Tabla de Pulse Pro actualizada y reversión automática a modo sólido al volver a Free."
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.3/Pulse_0.1.3_x64-setup.exe",
+  "notes": "- Detección automática en tiempo real de juegos nuevos de Steam (sin pulsar Escanear).\n- También detecta automáticamente desinstalaciones y bibliotecas en otros discos (libraryfolders.vdf).\n- Conserva tus favoritos, notas, complementos, horas y ajustes al actualizarse la biblioteca.\n- Consumo prácticamente nulo (~0% CPU, solo vigila metadatos de appmanifest_*.acf cada 4 s)."
 }
