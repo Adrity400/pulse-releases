@@ -1,6 +1,6 @@
 {
-  "version": "0.1.9",
+  "version": "0.1.10",
   "publishedAt": "2026-12-28",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.9/Pulse_0.1.9_x64-setup.exe",
-  "notes": "- Mucha mejor visibilidad de la foto de fondo personalizada entre todos los juegos (eliminado el doble oscurecimiento).\n- Nuevo ajuste 'Brillo de la foto' (30%–120%) junto a 'Oscuridad / Velo' (0%–90%) y 'Desenfoque' (0–24 px).\n- Valores por defecto mucho más claros al elegir una foto (velo 28%, desenfoque 2 px, brillo 90%)."
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.10/Pulse_0.1.10_x64-setup.exe",
+  "notes": "- Actualizaciones automáticas mucho más fiables para todos los usuarios (fetch directo CORS, curl.exe nativo y respaldo GitHub Releases API).\n- Comprobación inmediata al abrir Pulse (sin esperar al escaneo) y cada 3 minutos.\n- Descarga e instalación silenciosa más rápida con curl.exe en Windows 10/11.\n- La pestaña de testing/builds locales sigue oculta para usuarios normales (solo Admins/Owners)."
 }
