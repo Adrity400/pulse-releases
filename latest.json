@@ -1,0 +1,6 @@
+{
+  "version": "0.1.1",
+  "publishedAt": "2026-12-28",
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.1/Pulse_0.1.1_x64-setup.exe",
+  "notes": "- Detección automática de nuevas actualizaciones en segundo plano (al abrir y cada 15 min).\n- Tarjeta discreta en la barra lateral izquierda con resumen de novedades.\n- Ventana ampliable de cambios (Ver cambios) para leer cómodamente qué hay nuevo.\n- Botón Reiniciar para aplicar: descarga, actualiza en silencio y vuelve a abrir Pulse solo.\n- Canal público solo de instaladores (pulse-releases) manteniendo el código privado."
+}
