@@ -1,8 +1,8 @@
 {
-  "version": "0.1.21",
+  "version": "0.1.22",
   "publishedAt": "2026-12-28",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.21/Pulse_0.1.21_x64-setup.exe",
-  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.21/pulse-launcher.exe",
-  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.21/pulse-update.pup",
-  "notes": "- Las plataformas sin juegos detectados ya no aparecen; si no hay ninguna, muestra aviso con acceso directo a Discord.\n- Nueva pestaña pública Actualizaciones en Ajustes con opciones: No actualizar automáticamente, No actualizar jugando y Solo actualizar manualmente (las herramientas de testing siguen siendo solo para Owner/Admin).\n- Nuevo canal Beta exclusivo para Beta Testers autorizados desde el panel web; las versiones Estables llegan a todo el mundo."
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.22/Pulse_0.1.22_x64-setup.exe",
+  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.22/pulse-launcher.exe",
+  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.22/pulse-update.pup",
+  "notes": "- Bandeja del sistema de Windows ('la flechita'): al cerrar con la X, Pulse se queda en segundo plano contando tu tiempo de juego y vigilando tus bibliotecas con consumo mínimo. Clic izquierdo para abrirlo y clic derecho para salir completamente.\n- Nuevo interruptor en Ajustes → Rendimiento para activar/desactivar el cierre a la bandeja."
 }
