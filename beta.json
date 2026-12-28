@@ -1,8 +1,9 @@
 {
-  "version": "0.1.23",
+  "version": "0.1.24",
+  "channel": "beta",
   "publishedAt": "2026-12-28",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.23/Pulse_0.1.23_x64-setup.exe",
-  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.23/pulse-launcher.exe",
-  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.23/pulse-update.pup",
-  "notes": "- Detección ampliada de juegos recién comprados o sin tiempo jugado en Steam (escanea localconfig.vdf completo y librarycache ordenado por los más recientes, verificando tipo 'game').\n- Sincronización silenciosa automática cada 1 minuto de TODAS tus bibliotecas y cuentas de Steam (también cuando Pulse está en la bandeja)."
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.24-beta/Pulse_0.1.24_x64-setup.exe",
+  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.24-beta/pulse-launcher.exe",
+  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.24-beta/pulse-update.pup",
+  "notes": "[BETA] - Traducciones completas a los 11 idiomas en ProModal, Sidebar, TopBar, Actualizaciones, bandeja y cambiador de cuentas de Steam.\n[BETA] - Ya no escanea bibliotecas mientras Pulse está en la bandeja del sistema, y reescanea al instante en cuanto vuelves a abrirlo."
 }
