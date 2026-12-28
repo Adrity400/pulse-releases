@@ -1,7 +1,7 @@
 {
-  "version": "0.1.14",
+  "version": "0.1.15",
   "publishedAt": "2026-12-28",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.14/Pulse_0.1.14_x64-setup.exe",
-  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.14/pulse-launcher.exe",
-  "notes": "- Corregido el menú 'Recientes' que quedaba detrás de las portadas de los juegos.\n- Corregido el buscador: buscar una letra como 'd' ya no muestra Wallpaper Engine por su género.\n- Añadidos accesos directos a la Biblioteca y Tienda de Epic Games en la barra lateral y en 'No instalados'.\n- Nuevo (Pulse Pro): Cambiador de cuentas de Steam sin contraseñas, con selector en la barra lateral y asignación automática de cuenta por juego."
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.15/Pulse_0.1.15_x64-setup.exe",
+  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v0.1.15/pulse-launcher.exe",
+  "notes": "- Privacidad reforzada en el cambiador de cuentas de Steam: 100% local y cifrado en disco con Windows DPAPI (vinculado solo a tu usuario de Windows; nunca se envía a ningún servidor)."
 }
