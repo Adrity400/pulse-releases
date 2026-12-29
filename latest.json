@@ -1,8 +1,8 @@
 {
-  "version": "1.2.1",
+  "version": "1.2.2",
   "publishedAt": "2026-12-29",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v1.2.1/Pulse_1.2.1_x64-setup.exe",
-  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.2.1/pulse-launcher.exe",
-  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.2.1/pulse-update.pup",
-  "notes": "- Minecraft ya no sale duplicado (quitado Minecraft Launcher repetido de Xbox y deduplicado Roblox).\n- Iconos para cada cliente de Minecraft en el selector (Minecraft Launcher, Lunar, Badlion, Feather, Prism, Modrinth, CurseForge, etc.).\n- Estado real de Steam leído directamente de localconfig.vdf (ePersonaState) y detección de Steam cerrado.\n- Cambios rápidos de estado en Steam serializados para que siempre se aplique el último.\n- Eliminado el botón de Descargas de la barra de controles de Steam."
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v1.2.2/Pulse_1.2.2_x64-setup.exe",
+  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.2.2/pulse-launcher.exe",
+  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.2.2/pulse-update.pup",
+  "notes": "- Cambio de estado de Steam silencioso: usa -silent -ifrunning cuando Steam está abierto y guarda ePersonaState en localconfig.vdf sin abrir Steam si está cerrado.\n- Accesos directos en Minecraft a las carpetas Mods (.minecraft/mods) y Resource Packs (.minecraft/resourcepacks), tanto en Propiedades como en el selector de clientes."
 }
