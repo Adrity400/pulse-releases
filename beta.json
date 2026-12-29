@@ -1,8 +1,8 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "publishedAt": "2026-12-29",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v1.2.0/Pulse_1.2.0_x64-setup.exe",
-  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.2.0/pulse-launcher.exe",
-  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.2.0/pulse-update.pup",
-  "notes": "- Nuevos detectores de launchers: Rockstar Games Launcher, HoYoverse (Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd), RecompLauncher y clientes de Minecraft (Minecraft Launcher, Lunar, Badlion, Feather, Prism, Modrinth, CurseForge, ATLauncher, GDLauncher, MultiMC, NoRisk, Dawn).\n- Selector de cliente de Minecraft: si tienes más de 1 cliente instalado, al pulsar Jugar te pregunta con cuál abrir (con opción de recordar).\n- Rediseño sobrio del banner de inicio (sin neón ni brillos exagerados, botón Propiedades).\n- Pulse Pro vuelve a requerir cuenta/clave y la licencia se actualiza a PolyForm Noncommercial 1.0.0."
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v1.2.1/Pulse_1.2.1_x64-setup.exe",
+  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.2.1/pulse-launcher.exe",
+  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.2.1/pulse-update.pup",
+  "notes": "- Minecraft ya no sale duplicado (quitado Minecraft Launcher repetido de Xbox y deduplicado Roblox).\n- Iconos para cada cliente de Minecraft en el selector (Minecraft Launcher, Lunar, Badlion, Feather, Prism, Modrinth, CurseForge, etc.).\n- Estado real de Steam leído directamente de localconfig.vdf (ePersonaState) y detección de Steam cerrado.\n- Cambios rápidos de estado en Steam serializados para que siempre se aplique el último.\n- Eliminado el botón de Descargas de la barra de controles de Steam."
 }
