@@ -1,8 +1,8 @@
 {
-  "version": "1.0.0",
-  "publishedAt": "2026-12-28",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v1.0.0/Pulse_1.0.0_x64-setup.exe",
-  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.0.0/pulse-launcher.exe",
-  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.0.0/pulse-update.pup",
-  "notes": "- ¡Pulse 1.0.0 ya es 100% GRATIS y Open Source (Licencia MIT)!\n- Todas las funciones que antes eran Pro están ahora desbloqueadas para todo el mundo: 11 temas, modo transparente y foto de fondo, cambiador de cuentas de Steam (cifrado DPAPI), notas/argumentos por juego, complementos ilimitados, escáner de Hardware y Drivers, y cero anuncios.\n- Incluye también todas las mejoras de la beta (traducciones a 11 idiomas, biblioteca exacta de Steam, cambio de cuenta fiable y pausa de escaneo en la bandeja)."
+  "version": "1.0.1",
+  "publishedAt": "2026-12-29",
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v1.0.1/Pulse_1.0.1_x64-setup.exe",
+  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.0.1/pulse-launcher.exe",
+  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.0.1/pulse-update.pup",
+  "notes": "- Instancia única por sesión de Windows: solo puede haber 1 Pulse abierto.\n- Si cierras Pulse con la X (se queda en la bandeja) y lo vuelves a abrir, se restaura y enfoca la ventana que ya estaba en segundo plano en lugar de abrir una nueva."
 }
