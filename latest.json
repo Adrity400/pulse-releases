@@ -1,8 +1,8 @@
 {
-  "version": "1.2.2",
+  "version": "1.2.3",
   "publishedAt": "2026-12-29",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v1.2.2/Pulse_1.2.2_x64-setup.exe",
-  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.2.2/pulse-launcher.exe",
-  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.2.2/pulse-update.pup",
-  "notes": "- Cambio de estado de Steam silencioso: usa -silent -ifrunning cuando Steam está abierto y guarda ePersonaState en localconfig.vdf sin abrir Steam si está cerrado.\n- Accesos directos en Minecraft a las carpetas Mods (.minecraft/mods) y Resource Packs (.minecraft/resourcepacks), tanto en Propiedades como en el selector de clientes."
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v1.2.3/Pulse_1.2.3_x64-setup.exe",
+  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.2.3/pulse-launcher.exe",
+  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.2.3/pulse-update.pup",
+  "notes": "- Nuevo logotipo de Pulse actualizado en toda la app: icono de Windows (.ico multi-resolución), bandeja del sistema, barra de título, favicon, logo principal y portal web."
 }
