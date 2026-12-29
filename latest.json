@@ -1,8 +1,8 @@
 {
-  "version": "1.2.3",
+  "version": "1.3.0",
   "publishedAt": "2026-12-29",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v1.2.3/Pulse_1.2.3_x64-setup.exe",
-  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.2.3/pulse-launcher.exe",
-  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.2.3/pulse-update.pup",
-  "notes": "- Nuevo logotipo de Pulse actualizado en toda la app: icono de Windows (.ico multi-resolución), bandeja del sistema, barra de título, favicon, logo principal y portal web."
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v1.3.0/Pulse_1.3.0_x64-setup.exe",
+  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.3.0/pulse-launcher.exe",
+  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.3.0/pulse-update.pup",
+  "notes": "- Nuevo módulo Pulse Boost integrado en la barra superior (Biblioteca | Resumen | Boost | Ajustes), con el motor de Pulse-Tweaks y una interfaz limpia y sobria.\n- Perfiles acumulativos: Suave (solo Suave), Recomendado (Suave + Recomendado) y Agresivo (Suave + Recomendado + Agresivo), además de toggles individuales y Revertir todo.\n- Monitor de CPU y RAM mejorado: ahora agrupa los procesos repetidos (ej. chrome.exe (5) · 1.7 GB) con barras proporcionales y acceso rápido a Boost.\n- Corregida la colisión del banner de cuentas de Steam con la vista Lista (CompactList).\n- Refresco automático de la caché de iconos de Windows (ie4uinit.exe -show) al actualizar."
 }
