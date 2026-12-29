@@ -1,8 +1,8 @@
 {
-  "version": "1.1.1",
+  "version": "1.2.0",
   "publishedAt": "2026-12-29",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v1.1.1/Pulse_1.1.1_x64-setup.exe",
-  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.1.1/pulse-launcher.exe",
-  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.1.1/pulse-update.pup",
-  "notes": "- Detección exacta de juegos de Steam descargándose (StateFlags): ahora juegos como A Way Out que están bajando muestran \"Descargando · X%\" con barra de progreso y aparecen tanto en Instalados como en No instalados.\n- Última vez jugado (LastPlayed) ahora también se lee desde localconfig.vdf para que los juegos recién añadidos salgan al instante en Recientes y en el Escaparate.\n- El watcher de Steam ahora detecta cambios de fecha (mtime) en appmanifest_*.acf para pasar el juego a Instalado en segundos al terminar la descarga."
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v1.2.0/Pulse_1.2.0_x64-setup.exe",
+  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.2.0/pulse-launcher.exe",
+  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.2.0/pulse-update.pup",
+  "notes": "- Nuevos detectores de launchers: Rockstar Games Launcher, HoYoverse (Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd), RecompLauncher y clientes de Minecraft (Minecraft Launcher, Lunar, Badlion, Feather, Prism, Modrinth, CurseForge, ATLauncher, GDLauncher, MultiMC, NoRisk, Dawn).\n- Selector de cliente de Minecraft: si tienes más de 1 cliente instalado, al pulsar Jugar te pregunta con cuál abrir (con opción de recordar).\n- Rediseño sobrio del banner de inicio (sin neón ni brillos exagerados, botón Propiedades).\n- Pulse Pro vuelve a requerir cuenta/clave y la licencia se actualiza a PolyForm Noncommercial 1.0.0."
 }

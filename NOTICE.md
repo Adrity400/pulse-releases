@@ -1,6 +1,7 @@
 # Third-Party Trademarks Notice
 
-Copyright (c) 2026 Pulse — Adrity400. Licensed under the MIT License (see LICENSE).
+Copyright (c) 2026 Pulse — Adrity400.
+Licensed under the PolyForm Noncommercial License 1.0.0 (see LICENSE).
 
 Pulse is an independent desktop game launcher and is not affiliated with,
 endorsed by, or sponsored by any of the platforms or publishers listed below.
