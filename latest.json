@@ -1,8 +1,8 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "publishedAt": "2026-12-30",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v1.4.0/Pulse_1.4.0_x64-setup.exe",
-  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.4.0/pulse-launcher.exe",
-  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.4.0/pulse-update.pup",
-  "notes": "- Detección universal automática de plataformas y launchers activos (EA App, Steam, Epic, Riot, Battle.net, Xbox, Ubisoft, GOG) en cualquier unidad de Windows, aunque aún no tengan juegos instalados.\n- Watcher multi-plataforma en segundo plano: detecta automáticamente cuándo instalas o abres un nuevo launcher o juego (cada ~12s, y Steam cada 4s) y actualiza la barra lateral y la biblioteca sin reiniciar Pulse.\n- Escáner de EA App mejorado: busca en todas las unidades montadas y entradas de desinstalación de Windows, y localiza el ejecutable principal real de cada juego."
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v1.4.1/Pulse_1.4.1_x64-setup.exe",
+  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.4.1/pulse-launcher.exe",
+  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.4.1/pulse-update.pup",
+  "notes": "- Nuevas animaciones modernas y suaves (sin brusquedad): entrada fluida de vistas, cascada sutil en tarjetas de biblioteca, transición sedosa en el banner y modales/panel lateral animados.\n- Respeta tanto el ajuste Reducir movimiento como la preferencia del sistema (prefers-reduced-motion).\n- Correcciones de bugs: CompactList protege listas vacías, soporta Descargando · X%, Enter instala juegos no instalados y evita abrir carpetas vacías; Escape y reset en el selector de Minecraft; escritura segura de ePersonaState en localconfig.vdf."
 }
