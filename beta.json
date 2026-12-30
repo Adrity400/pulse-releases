@@ -1,8 +1,8 @@
 {
-  "version": "1.4.2",
-  "publishedAt": "2026-12-30",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v1.4.2/Pulse_1.4.2_x64-setup.exe",
-  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.4.2/pulse-launcher.exe",
-  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.4.2/pulse-update.pup",
-  "notes": "- Indicadores deslizantes suaves (sin teletransporte) al cambiar entre Biblioteca y Resumen en la barra superior, entre vistas (Cuadrícula / Resumen / Lista), Instalados / No instalados, y en las pestañas laterales de Ajustes."
+    "version":  "1.5.0",
+    "publishedAt":  "2026-12-30",
+    "url":  "https://github.com/Adrity400/pulse-releases/releases/download/v1.5.0/Pulse_1.5.0_x64-setup.exe",
+    "exeUrl":  "https://github.com/Adrity400/pulse-releases/releases/download/v1.5.0/pulse-launcher.exe",
+    "pupUrl":  "https://github.com/Adrity400/pulse-releases/releases/download/v1.5.0/pulse-update.pup",
+    "notes":  "- Nuevo HUD en juego (overlay transparente sin inyección DLL, seguro en anti-cheats) con pestaña propia en Ajustes -\u003e HUD en juego, modos Solo texto / Minimal / Píldora, atajo global personalizable (Ctrl+Shift+O por defecto), CPU/RAM/GPU/Temperatura y control completo de Spotify/multimedia.\n- Nuevo apartado Clips que importa automáticamente Medal, Echo, NVIDIA, SteelSeries, Captures y OBS con reproductor integrado y copiado silencioso al portapapeles (listo para Ctrl+V).\n- Soporte completo para Epic Games Launcher v2 (com.epicgames.eglv2): detecta juegos instalados y no instalados, tiempo jugado, portadas oficiales e instalación en 1 clic, más pestañas separadas Steam / Epic en No instalados y selector de cuentas Epic.\n- Cambiador de cuentas de Steam rediseñado con fotos de perfil reales locales (avatarcache) y controles contextuales en el TopBar (Steam solo en Steam, Epic solo en Epic).\n- Rediseño editorial de Biblioteca (NexusGrid), Resumen (BentoDashboard más compacto, badge En vivo rojo pulsante y filtro estricto de instalados en Recientes) y Ajustes agrupados.\n- Transiciones deslizantes suaves con rebote en todos los selectores y chequeo de actualizaciones cada 20s + instantáneo al enfocar Pulse."
 }
