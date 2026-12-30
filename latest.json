@@ -1,8 +1,8 @@
 {
-  "version": "1.3.1",
-  "publishedAt": "2026-12-29",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v1.3.1/Pulse_1.3.1_x64-setup.exe",
-  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.3.1/pulse-launcher.exe",
-  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.3.1/pulse-update.pup",
-  "notes": "- Eliminado por completo el módulo de tweaks (Pulse Boost) de la app.\n- Se mantienen la corrección de Vista Lista (CompactList), el monitor de CPU/RAM agrupado por proceso y el refresco de caché de iconos."
+  "version": "1.4.0",
+  "publishedAt": "2026-12-30",
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v1.4.0/Pulse_1.4.0_x64-setup.exe",
+  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.4.0/pulse-launcher.exe",
+  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.4.0/pulse-update.pup",
+  "notes": "- Detección universal automática de plataformas y launchers activos (EA App, Steam, Epic, Riot, Battle.net, Xbox, Ubisoft, GOG) en cualquier unidad de Windows, aunque aún no tengan juegos instalados.\n- Watcher multi-plataforma en segundo plano: detecta automáticamente cuándo instalas o abres un nuevo launcher o juego (cada ~12s, y Steam cada 4s) y actualiza la barra lateral y la biblioteca sin reiniciar Pulse.\n- Escáner de EA App mejorado: busca en todas las unidades montadas y entradas de desinstalación de Windows, y localiza el ejecutable principal real de cada juego."
 }
