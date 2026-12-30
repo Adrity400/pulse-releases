@@ -1,8 +1,8 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.2",
   "publishedAt": "2026-12-30",
-  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v1.4.1/Pulse_1.4.1_x64-setup.exe",
-  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.4.1/pulse-launcher.exe",
-  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.4.1/pulse-update.pup",
-  "notes": "- Nuevas animaciones modernas y suaves (sin brusquedad): entrada fluida de vistas, cascada sutil en tarjetas de biblioteca, transición sedosa en el banner y modales/panel lateral animados.\n- Respeta tanto el ajuste Reducir movimiento como la preferencia del sistema (prefers-reduced-motion).\n- Correcciones de bugs: CompactList protege listas vacías, soporta Descargando · X%, Enter instala juegos no instalados y evita abrir carpetas vacías; Escape y reset en el selector de Minecraft; escritura segura de ePersonaState en localconfig.vdf."
+  "url": "https://github.com/Adrity400/pulse-releases/releases/download/v1.4.2/Pulse_1.4.2_x64-setup.exe",
+  "exeUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.4.2/pulse-launcher.exe",
+  "pupUrl": "https://github.com/Adrity400/pulse-releases/releases/download/v1.4.2/pulse-update.pup",
+  "notes": "- Indicadores deslizantes suaves (sin teletransporte) al cambiar entre Biblioteca y Resumen en la barra superior, entre vistas (Cuadrícula / Resumen / Lista), Instalados / No instalados, y en las pestañas laterales de Ajustes."
 }
